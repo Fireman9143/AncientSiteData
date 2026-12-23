@@ -1,0 +1,31 @@
+site,country,site_type,latitude_deg,longitude_deg,coordinate_note,coordinate_precision
+Giza Pyramid Complex,Egypt,pyramids,29.9792,31.1342,Approximate complex reference point; site centroid,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Stonehenge,United Kingdom,stone circle,51.1789,-1.8254,Monument centre; UNESCO thematic study coordinates,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Göbekli Tepe,Türkiye,megalithic enclosures,37.2232,38.9224,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Machu Picchu,Peru,Inca monumental complex,-13.1631,-72.545,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Teotihuacan,Mexico,urban ceremonial complex,19.6917,-98.8417,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Angkor Wat,Cambodia,temple complex,13.4125,103.8667,Temple reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Nan Madol,Federated States of Micronesia,artificial-island megalithic complex,6.844,158.333,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Rapa Nui - Orongo,Chile,ceremonial village / moai landscape,-27.1895,-109.4426,Orongo reference point; not island centroid,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Carnac Alignments,France,standing-stone alignments,47.584,-3.057,Approximate alignment-area reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Newgrange,Ireland,passage tomb,53.6947,-6.4756,Monument reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Avebury,United Kingdom,stone circles and henge,51.4286,-1.8541,Monument reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Callanish Standing Stones,United Kingdom,stone circle,58.198,-6.746,Approximate monument reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Ġgantija Temples,Malta,megalithic temple,36.049,14.269,UNESCO periodic report coordinate,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Ħaġar Qim,Malta,megalithic temple,35.83,14.443,UNESCO periodic report coordinate,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Mnajdra,Malta,megalithic temple,35.828,14.437,UNESCO periodic report coordinate,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Nabta Playa,Egypt,Neolithic megalithic landscape,22.508,30.7256,Approximate basin/site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Tiwanaku,Bolivia,megalithic ceremonial complex,-16.5547,-68.6733,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Sacsayhuamán,Peru,megalithic monumental complex,-13.5078,-71.9822,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Chichén Itzá,Mexico,Maya ceremonial city,20.6827,-88.5687,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Tikal,Guatemala,Maya ceremonial city,17.222,-89.6237,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Caral-Supe,Peru,monumental urban / ceremonial complex,-10.8935,-77.5205,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Chavín de Huántar,Peru,ceremonial centre,-9.5943,-77.177,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Ur Ziggurat,Iraq,ziggurat,30.9627,46.1031,Approximate monument reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Petra,Jordan,rock-cut monumental landscape,30.3285,35.4444,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Sanchi,India,Buddhist monumental complex,23.4794,77.7397,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Monks Mound / Cahokia,United States,earthen monumental complex,38.6605,-90.0621,Approximate mound reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Rakhigarhi,India,Indus urban archaeological site,29.2929,76.1159,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Rego Grande,Brazil,megalithic stone circle,2.6217,-51.0053,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Sakaro Soddo Megaliths,Ethiopia,standing-stone field,6.3747,38.3499,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
+Roknia Dolmens,Algeria,dolmen cemetery,36.5141,7.2141,Approximate site reference point,screening-level; verify against site survey/GIS boundary before fine-scale testing
